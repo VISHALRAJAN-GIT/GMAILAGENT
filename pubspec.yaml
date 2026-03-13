@@ -1,0 +1,39 @@
+name: mail_ai_agent
+description: "Floating AI mail agent for Windows and Web"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Lottie animations
+  lottie: ^3.1.2
+
+  # HTTP for AI API calls
+  http: ^1.2.0
+
+  # Windows frameless draggable window
+  bitsdojo_window: ^0.1.6
+
+  # Google and Gmail Integration
+  google_sign_in: ^6.2.1
+  googleapis: ^13.2.0
+  googleapis_auth: ^1.6.0
+  extension_google_sign_in_as_googleapis_auth: any
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/animations/

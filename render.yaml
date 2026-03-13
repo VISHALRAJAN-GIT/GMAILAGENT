@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: gmail-ai-agent
+    env: static
+    buildCommand: flutter build web --release --base-href "/"
+    staticPublishPath: build/web
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: no-cache
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
