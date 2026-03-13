@@ -4,8 +4,10 @@
 set -e
 
 echo "🔧 Installing Flutter..."
-git clone https://github.com/flutter/flutter.git --depth 1 -b stable /opt/flutter
-export PATH="$PATH:/opt/flutter/bin"
+if [ ! -d "$HOME/flutter" ]; then
+  git clone https://github.com/flutter/flutter.git --depth 1 -b stable $HOME/flutter
+fi
+export PATH="$PATH:$HOME/flutter/bin"
 
 echo "✅ Verifying Flutter..."
 flutter doctor --android-licenses || true
